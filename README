@@ -1,0 +1,1 @@
+GOOS=windows GOARCH=amd64 go build -o TestSat.exe . && echo "完成" && ls -lh TestSat.exe
